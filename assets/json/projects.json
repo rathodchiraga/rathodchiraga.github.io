@@ -1,0 +1,17 @@
+{
+  "intro": "Flutter apps on Google Play, plus delivery, streaming, service and Android utility apps.",
+  "projects": [
+    { "title": "POS App", "icon": "point_of_sale", "featured": true, "description": "Production point-of-sale app published on Google Play.", "tags": ["Flutter", "Firebase"], "image": "", "store_url": "" },
+    { "title": "Quiz App", "icon": "quiz", "featured": true, "description": "Production quiz app published on Google Play.", "tags": ["Flutter", "Firebase"], "image": "", "store_url": "" },
+    { "title": "Image Sharing App", "icon": "photo_library", "featured": true, "description": "Production image sharing app published on Google Play.", "tags": ["Flutter", "Firebase"], "image": "", "store_url": "" },
+    { "title": "JEX Movers", "icon": "local_shipping", "description": "Multi-service app for food, parcel and taxi delivery.", "tags": ["Flutter"] },
+    { "title": "JEX Driver", "icon": "navigation", "description": "Companion app with real-time location tracking.", "tags": ["Flutter", "Live Location"] },
+    { "title": "JEX Ads", "icon": "campaign", "description": "In-app advertisement management.", "tags": ["Flutter"] },
+    { "title": "Home Service", "icon": "home_repair_service", "description": "Mobile app delivered from requirements to Google Play release.", "tags": ["Flutter"] },
+    { "title": "Audio & Video Streaming", "icon": "play_circle", "description": "Mobile app delivered from requirements to Google Play release.", "tags": ["Flutter"] },
+    { "title": "Vehicle Service", "icon": "directions_car", "description": "Mobile app delivered from requirements to Google Play release.", "tags": ["Flutter"] },
+    { "title": "Let's Play", "icon": "sports_esports", "description": "Android application built from scratch.", "tags": ["Android"] },
+    { "title": "CS Jobs", "icon": "work", "description": "Android application built from scratch.", "tags": ["Android"] },
+    { "title": "CBM Calculator", "icon": "calculate", "description": "Android application built from scratch.", "tags": ["Android"] }
+  ]
+}

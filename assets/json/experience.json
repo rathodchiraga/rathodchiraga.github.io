@@ -1,0 +1,14 @@
+{
+  "intro": "7+ years of Android and Flutter development across Jamnagar, Rajkot and Ahmedabad.",
+  "jobs": [
+    { "role": "Senior Flutter Developer", "company": "Smart Web Tech · Jamnagar", "period": "Oct 2022 – Present", "summary": "Delivered 3 production apps using clean architecture, Riverpod, BLoC, Firebase, automated testing and CI/CD pipelines.", "tags": ["Riverpod", "BLoC", "Firebase", "CI/CD"] },
+    { "role": "Flutter Developer", "company": "Tretanz Infotech · Rajkot", "period": "Aug 2021 – Sep 2022", "summary": "Delivered 3 mobile apps from requirements to Google Play release.", "tags": ["Flutter", "BLoC", "Provider"] },
+    { "role": "Flutter Developer", "company": "Green Specks Media · Ahmedabad", "period": "Mar 2020 – Jul 2021", "summary": "Built the JEX Movers, JEX Driver and JEX Ads applications.", "tags": ["JEX Movers", "JEX Driver", "JEX Ads"] },
+    { "role": "Android Developer", "company": "Stark Technology · Ahmedabad", "period": "Jan 2020 – Mar 2020", "summary": "Developed Android applications in Java for preschool and educational platforms.", "tags": ["Android", "Java"] },
+    { "role": "Android Developer", "company": "ERIENCE Solution · Ahmedabad", "period": "Mar 2019 – Nov 2019", "summary": "Built the Let's Play, CS Jobs and CBM Calculator Android applications.", "tags": ["Android"] }
+  ],
+  "education": [
+    { "degree": "Master of Computer Application (MCA)", "college": "Hariya College, Gujarat Technological University", "year": "2017" },
+    { "degree": "Bachelor of Computer Application (BCA)", "college": "Vidyasagar Infotech College, Saurashtra University", "year": "2013" }
+  ]
+}

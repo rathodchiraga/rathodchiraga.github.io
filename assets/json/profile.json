@@ -1,0 +1,22 @@
+{
+  "name": "Chirag Rathod",
+  "role": "Senior Flutter Developer",
+  "tagline": "Building Android and iOS apps with Flutter, Dart and Firebase.",
+  "about": "Senior Flutter Developer in Jamnagar, Gujarat with 7+ years in mobile app development.",
+  "location": "Jamnagar, Gujarat",
+  "email": "rathodchiraga@gmail.com",
+  "linkedin": "linkedin.com/in/rathodchiraga",
+  "github": "github.com/rathodchiraga",
+  "banner_title": "Let's build your app",
+  "banner_text": "Android and iOS development with Flutter and Firebase.",
+  "phone_rows": [
+    { "icon": "layers", "label": "Flutter & Dart UI" },
+    { "icon": "cloud_sync", "label": "Firebase" },
+    { "icon": "devices", "label": "Android & iOS" }
+  ],
+  "highlights": [
+    { "icon": "workspace_premium", "title": "7+ Years Experience", "text": "Mobile application development with Flutter and Android." },
+    { "icon": "smartphone", "title": "Android and iOS", "text": "Apps built with Flutter, Dart and Firebase." },
+    { "icon": "shop", "title": "Apps on Google Play", "text": "Production apps taken from requirements to release." }
+  ]
+}

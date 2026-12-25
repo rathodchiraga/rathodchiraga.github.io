@@ -1,0 +1,12 @@
+{
+  "groups": [
+    { "icon": "code", "title": "Languages", "items": ["Flutter", "Dart", "Java", "Kotlin"] },
+    { "icon": "account_tree", "title": "State Management", "items": ["Riverpod", "BLoC", "Provider", "GetX"] },
+    { "icon": "database", "title": "Backend and Storage", "items": ["Firebase Auth", "Cloud Firestore", "FCM", "Firebase Storage", "SQLite", "Hive"] },
+    { "icon": "api", "title": "APIs", "items": ["REST APIs", "RESTful Web Services", "JSON Parsing", "HTTP"] },
+    { "icon": "verified_user", "title": "Testing and CI/CD", "items": ["Unit Testing", "Flutter Test", "Mockito", "CI/CD Pipelines"] },
+    { "icon": "build", "title": "Tools and Release", "items": ["Git", "GitHub", "Google Play Console", "App Store Connect", "Agile", "Scrum"] },
+    { "icon": "tune", "title": "Other", "items": ["Push Notifications", "UI/UX Implementation", "Debugging", "Performance Optimization"] },
+    { "icon": "auto_awesome", "title": "Professional Development", "items": ["AI-Powered Full Stack Development (LLM API Integration)", "Technical Content Creation"] }
+  ]
+}

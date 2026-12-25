@@ -1,0 +1,5 @@
+body { margin: 0; background: #071A1F; color: #F0EEE9; font-family: Inter, sans-serif; }
+summary::-webkit-details-marker { display: none; }
+a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px solid #85CFCB; outline-offset: 2px; }
+.phone-glow { box-shadow: 0 0 64px rgba(133, 207, 203, 0.2); }
+.material-symbols-outlined { width: 1em; overflow: hidden; white-space: nowrap; line-height: 1; }
